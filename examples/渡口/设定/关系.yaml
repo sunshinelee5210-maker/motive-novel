@@ -1,0 +1,37 @@
+relations:
+  - from: shen-yan
+    to: lu-qing
+    view: 只当她是来历不明的过客
+    debt: 无
+    guard: 防她扯进父亲的旧事
+    touch: 若她拿出与父亲有关的物件，沈砚会重新看她
+  - from: lu-qing
+    to: shen-yan
+    view: 像是会多问一句的本地人，不宜深交
+    debt: 欠他父亲一饭之恩，但还没认出他
+    guard: 防他把自己的行踪说出去
+    touch: 若沈砚肯不声张，陆青愿意用一条旧闻交换渡船
+  - from: shen-yan
+    to: pei-zhou
+    view: 外乡来的生客
+    debt: 无
+    guard: 防他在渡口闹事
+    touch: 若裴舟提到父亲，沈砚会追问
+  - from: pei-zhou
+    to: shen-yan
+    view: 可收买的本地年轻人
+    debt: 无
+    guard: 防他向官差报信
+    touch: 若沈砚肯指路，裴舟愿意出钱
+  - from: lu-qing
+    to: pei-zhou
+    view: 奉命来夺账册的人
+    debt: 无
+    guard: 防他找到货栈
+    touch: 无。除非裴舟先亮出东家的把柄，否则陆青不会见他
+  - from: pei-zhou
+    to: lu-qing
+    view: 必须带回去的账房
+    debt: 无
+    guard: 防她把账册交给别人
+    touch: 若陆青肯交账册，裴舟可以暂时不抓人

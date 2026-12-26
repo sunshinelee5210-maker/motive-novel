@@ -1,0 +1,14 @@
+id: shen-yan
+name: 沈砚
+identity: 渡口记账的年轻人
+background: 父亲三年前在渡口失踪，只留下一张没有日期的船票
+wants: 查清父亲失踪前把船票留给谁
+fears: 父亲其实是自己走的，并非遇害
+debts: 渡口的旧账还挂在父亲名下
+never: 不拿别人的把柄逼人开口
+knows:
+  - 父亲失踪前最后一次出现在夜渡
+unknown:
+  - 陆青手里有同一年的船票存根
+manner: 先问清楚，再决定帮不帮
+situation: 在渡口账房整理旧簿

@@ -1,0 +1,12 @@
+title: 渡口
+premise: 一张旧船票把守渡人、寻人和追债的三个人逼到同一条船上。
+volumes:
+  - id: 1
+    name: 第一卷
+    aims:
+      - who: shen-yan
+        wants: 查清父亲失踪前把船票留给谁
+      - who: lu-qing
+        wants: 在追债人赶到前离开渡口
+      - who: pei-zhou
+        wants: 追回陆青带走的账册

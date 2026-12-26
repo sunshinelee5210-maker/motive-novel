@@ -1,0 +1,11 @@
+items:
+  - id: F001
+    fact: 陆青保存着一张与沈砚父亲失踪同年的船票存根
+    planted_chapter: 1
+    witnesses: [lu-qing]
+    knowers: [lu-qing]
+    mistaken: [shen-yan]
+    reader_knows: true
+    reveal_when: 沈砚看见存根，并且陆青确认他不会报官
+    payoff_chapter: null
+    status: planted

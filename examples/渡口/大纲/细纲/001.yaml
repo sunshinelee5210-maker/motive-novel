@@ -1,0 +1,39 @@
+chapter: 1
+title: 夜船未开
+scenes:
+  - place: 渡口账房
+    cast: [shen-yan, pei-zhou]
+    aims:
+      shen-yan: 问清这个外乡人来渡口找谁
+      pei-zhou: 从本地人口中问出外乡女子的落脚处
+    collision: 裴舟要沈砚指路，沈砚只肯先问对方找人的缘由
+    info_changes:
+      - who: shen-yan
+        learns: 裴舟在找一个带账册的外乡女子
+        from: pei-zhou
+    foreshadow:
+      plant: []
+      advance: []
+      payoff: []
+  - place: 货栈
+    cast: [lu-qing]
+    aims:
+      lu-qing: 确认夜船还开不开，并藏好账册和船票存根
+    collision: 陆青想连夜离开，可船家说江上起雾，夜船只等一个人
+    info_changes: []
+    foreshadow:
+      plant: [F001]
+      advance: []
+      payoff: []
+ending:
+  result: 沈砚还没见到陆青，裴舟已经开始挨家打听，船票存根仍在陆青手里
+  stance_changes:
+    - who: shen-yan
+      change: 无
+      cause: 他还不知道陆青与父亲有关
+    - who: lu-qing
+      change: 无
+      cause: 她还没认出沈砚
+    - who: pei-zhou
+      change: 无
+      cause: 他还没找到人

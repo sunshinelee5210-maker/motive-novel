@@ -1,0 +1,14 @@
+id: pei-zhou
+name: 裴舟
+identity: 替旧东家追账的人
+background: 靠追回外账立足，这次若空手回去，自己的差事也会丢
+wants: 追回陆青带走的账册
+fears: 东家发现账册里也有自己经手的亏空
+debts: 东家捏着他从前做假账的底
+never: 不在官差眼前公然绑人
+knows:
+  - 陆青可能藏在这一处渡口
+unknown:
+  - 沈砚正在查一张旧船票
+manner: 先礼后压，能买通就不硬抢
+situation: 刚到渡口，正在向船家打听外乡女子

@@ -1,0 +1,14 @@
+id: lu-qing
+name: 陆青
+identity: 来渡口避风的外乡账房
+background: 替旧东家管过三年账，离开时带走了一本能对上亏空的账册
+wants: 在追债人赶到前离开渡口
+fears: 账册被夺回去后，自己会被灭口
+debts: 曾受沈砚父亲一饭之恩
+never: 不把账册交给来历不明的人
+knows:
+  - 裴舟正在沿江追她
+unknown:
+  - 沈砚就是当年留饭那家人的儿子
+manner: 少说话，先看对方要什么
+situation: 藏在渡口货栈，等夜船
