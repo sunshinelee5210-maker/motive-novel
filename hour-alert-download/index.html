@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>币安小时异动提示下载</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: #16352c;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(155, 107, 255, 0.22), transparent 28%),
+        radial-gradient(circle at 88% 0%, rgba(255, 122, 184, 0.2), transparent 24%),
+        #f4f1ea;
+    }
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 48px 20px;
+    }
+    h1 { margin: 0 0 10px; font-size: 32px; }
+    p { margin: 0 0 28px; color: #5d6f67; line-height: 1.6; }
+    a.btn {
+      display: block;
+      margin-bottom: 14px;
+      padding: 18px 22px;
+      border-radius: 22px;
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: 800;
+      box-shadow: 0 16px 32px rgba(22, 53, 44, 0.12);
+    }
+    a.win { background: linear-gradient(160deg, #9b6bff, #4b22d6); }
+    a.apk { background: linear-gradient(160deg, #ff7ab8, #ff4f9a); }
+    small { display: block; margin-top: 6px; font-size: 13px; font-weight: 600; opacity: 0.86; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>币安小时异动提示</h1>
+    <p>点下面的按钮就会直接下载最终版。Windows 是压缩包，安卓是 1.11 安装包。</p>
+    <a class="btn win" href="./binance_hour_alert_windows.zip" download="币安小时异动提示_Windows.zip">
+      下载 Windows 版
+      <small>binance_hour_alert_windows.zip</small>
+    </a>
+    <a class="btn apk" href="./binance_hour_alert_android.apk" download="币安小时异动提示_Android.apk">
+      下载安卓版
+      <small>binance_hour_alert_android.apk · 1.11</small>
+    </a>
+  </main>
+</body>
+</html>
